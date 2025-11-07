@@ -1,0 +1,123 @@
+*{
+    padding:0px;
+    margin:0px;
+    text-align: center;
+}
+body{
+    background-color:#AAADC4;
+}
+#heading{
+    background-color: #A8577E;
+    height:4rem;
+    line-height:4rem;
+    color:#F5D7E3;
+}
+.choices{
+    height:15rem;
+    display:flex;
+    gap:7rem;
+    justify-content: center; 
+    align-items:center;
+    margin-top:5rem;
+}
+
+.moves{
+    font-size:1.5rem;
+   color:#6D1A36;
+}
+
+.choice{
+    height:8rem;
+    width:8rem;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.choice:hover{
+    background-color:rgb(165, 124, 199);
+}
+img{
+    height:7.5rem;
+    width:7.5rem;
+     border-radius: 50%;
+}
+img:hover{
+     border:1px solid white;
+    box-shadow:0 0 0 4px rgba(29,17,40,0.4);
+}
+.score{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:2rem;
+    font-size:1.5rem;
+    margin-top:5rem;
+}
+.win{
+    display:flex;
+    justify-content: center;
+    flex-direction:column;
+    height:10rem;
+    align-items:center;
+    gap:2rem;
+    margin-top:2rem;
+}
+.who-win{
+    background-color: rgb(29, 17, 40);
+    color:white;
+    font-size:1.2rem;
+    border-radius: 1rem;
+    width:fit-content;
+    padding:1rem;
+}
+.who-win:hover{
+    border:1px solid white;
+    box-shadow:0 0 0 4px rgba(29,17,40,0.4);
+}
+.rock{
+    background-image: url("rock.jpeg");
+    background-size: contain;
+}
+.paper{
+    background-image: url("paper.png");
+    background-size:contain;
+}
+.scissors{
+    background-image: url("scissors.jpeg");
+    background-size:contain;
+}
+.empty{
+    background-image:url("");
+}
+.compare{
+    height:10rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:5rem;
+}
+.picture{
+    height:150px;
+    width:150px;
+    border-radius:50%;
+    font-size:1.3rem;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+}
+#pic1{
+    height:120px;
+    width:120px;
+    border-radius:50%;
+}
+#pic2{
+    height:120px;
+    width:120px;
+    border-radius:50%;
+}
+
+.hide{
+    display:none;
+}
